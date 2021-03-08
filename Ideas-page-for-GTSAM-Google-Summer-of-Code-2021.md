@@ -48,10 +48,11 @@ Rules say that all communications between students and mentors **should** happen
 List of potential mentors (pairing of projects to mentors will be done when Google decides the number of slots assigned to GTSAM):
   - xxx
   - Jose Luis Blanco ([@jlblancoc](https://github.com/jlblancoc))
+  - Varun Agrawal ([@varunagrawal](https://github.com/varunagrawal))
 
 ***
 
-#### Project #1: XXXX
+#### Project #1: Logging and Code Coverage.
 
 * **Brief description:** XXXX
 
