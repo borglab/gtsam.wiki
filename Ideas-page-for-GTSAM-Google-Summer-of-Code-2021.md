@@ -64,6 +64,15 @@ XXX
 
 ***
 
+### Project #2: Refactor Matlab Wrapper
+
+* There is potential to make the Matlab wrapper generate leaner code for MEX wrapping.
+* This project would involve investigating the MEX file generation and identifying how to reduce boilerplate.
+
+* **Knowledge prerequisites:** C++, Matlab
+* **Difficulty level:** Middle
+
+
 #### Project #X: <PROJECT DESCRIPTION>
 
 * **Brief description:** XXX
